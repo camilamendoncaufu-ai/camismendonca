@@ -2,6 +2,15 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
+<script>
+  // Primeira visita neste navegador: vai para a Workana. Nas próximas, abre o portfólio.
+  try {
+    if (!localStorage.getItem('visitou')) {
+      localStorage.setItem('visitou', '1');
+      location.replace('https://www.workana.com/freelancer/b96db4957e8e832d74e78ce736827ad8');
+    }
+  } catch (e) {}
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Camila Mendonça | Portfólio</title>
 <meta name="description" content="Portfólio de Camila Mendonça, designer de marca, conteúdo e produto.">
