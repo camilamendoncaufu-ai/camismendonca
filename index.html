@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Camila Mendonça | Portfólio</title>
+<meta name="description" content="Portfólio de Camila Mendonça, designer de marca, conteúdo e produto.">
+<meta property="og:title" content="Camila Mendonça | Portfólio">
+<meta property="og:description" content="Designer de marca, conteúdo e produto.">
+<meta property="og:image" content="img/p2-leao.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23432f2e%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-family=%27Arial Black%27 font-size=%2730%27 text-anchor=%27middle%27 fill=%27%23feefb8%27%3ECM%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="fonts/ArchivoBlack.woff" as="font" type="font/woff" crossorigin>
+<style>
+  @font-face { font-family: "Archivo Black"; src: url("fonts/ArchivoBlack.woff") format("woff"); font-weight: 400; font-display: swap; }
+  @font-face { font-family: "DM Sans"; src: url("fonts/DMSans.woff") format("woff"); font-weight: 100 1000; font-display: swap; }
+
+  :root {
+    --blue: #c4dae8;
+    --butter: #feefb8;
+    --choco: #432f2e;
+    --display: "Archivo Black", "Arial Black", sans-serif;
+    --body: "DM Sans", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: var(--body); color: var(--choco); background: var(--choco); line-height: 1.55; -webkit-font-smoothing: antialiased; }
+  img { display: block; max-width: 100%; }
+  a { color: inherit; }
+
+  .section { padding: clamp(56px, 9vw, 120px) clamp(22px, 6vw, 96px); }
+  .blue { background: var(--blue); }
+  .butter { background: var(--butter); }
+  .choco { background: var(--choco); color: var(--butter); }
+  .wrap { max-width: 1180px; margin: 0 auto; }
+
+  .display { font-family: var(--display); font-weight: 400; line-height: .88; letter-spacing: -.035em; text-transform: uppercase; }
+  .pill {
+    display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+    padding: 7px 16px; border-radius: 999px; border: 1.5px solid currentColor; white-space: nowrap;
+  }
+  .pill.fill { background: var(--butter); color: var(--choco); border-color: var(--butter); }
+
+  /* Topo */
+  .topbar { display: flex; justify-content: space-between; align-items: center; font-size: 13px; font-weight: 600; letter-spacing: .04em; }
+  .topbar nav { display: flex; gap: 22px; }
+  .topbar nav a { text-decoration: none; }
+  .topbar nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+  .hero { min-height: 92vh; display: flex; flex-direction: column; justify-content: space-between; gap: 48px; }
+  .hero-title { font-size: clamp(40px, 13.5vw, 200px); }
+  .hero-title span { display: block; }
+  .hero-sub { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin-top: clamp(18px, 3vw, 32px); }
+  .hero-sub .pill { background: var(--choco); color: var(--blue); border-color: var(--choco); font-size: 14px; padding: 9px 22px; }
+  .hero-sub p { font-size: clamp(17px, 2vw, 22px); font-weight: 500; }
+  .hero-foot { display: flex; justify-content: space-between; align-items: end; gap: 24px; flex-wrap: wrap; font-size: 13px; font-weight: 600; }
+
+  /* Sumário */
+  .toc { display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: center; }
+  .toc h2 { font-size: clamp(52px, 8.4vw, 120px); color: var(--blue); }
+  .toc ol { list-style: none; display: grid; gap: 14px; font-size: clamp(17px, 1.8vw, 21px); }
+  .toc li a { display: flex; gap: 18px; text-decoration: none; }
+  .toc li a:hover span:last-child { text-decoration: underline; text-underline-offset: 5px; }
+  .toc li span:first-child { font-weight: 800; color: var(--blue); min-width: 28px; }
+
+  /* Sobre */
+  .about { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(36px, 6vw, 96px); align-items: start; }
+  .about h2 { font-size: clamp(48px, 7.5vw, 104px); }
+  .about .lead { font-size: clamp(20px, 2.2vw, 26px); font-weight: 500; line-height: 1.35; margin: 26px 0 0; max-width: 18em; }
+  .facts { display: grid; gap: 34px; padding-top: 10px; }
+  .facts h3 { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; font-weight: 800; margin-bottom: 12px; opacity: .75; }
+  .chips { display: flex; flex-wrap: wrap; gap: 10px; }
+  .chips .pill { font-size: 14px; letter-spacing: .02em; text-transform: none; padding: 9px 20px; background: var(--blue); border-color: var(--choco); }
+  .facts p { font-size: 17px; }
+
+  /* Divisor */
+  .divider { text-align: center; }
+  .divider h2 { font-size: clamp(64px, 13vw, 190px); color: var(--blue); }
+  .divider p { margin-top: 22px; font-size: 15px; letter-spacing: .1em; text-transform: uppercase; font-weight: 600; }
+
+  /* Projetos */
+  .project-head { display: grid; grid-template-columns: auto 1fr; gap: 14px 40px; align-items: end; margin-bottom: clamp(30px, 4vw, 52px); }
+  .num { font-size: clamp(80px, 12vw, 168px); }
+  .project-head h3 { font-family: var(--display); font-size: clamp(28px, 3.6vw, 48px); line-height: 1; letter-spacing: -.02em; text-transform: uppercase; margin-bottom: 14px; }
+  .project-head p { font-size: 17px; max-width: 36em; }
+  .project-head .meta { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
+  .project-head .meta .pill { font-size: 11px; padding: 5px 13px; }
+
+  .gallery { display: grid; gap: clamp(14px, 2vw, 24px); }
+  .g3 { grid-template-columns: 1.15fr 1fr; grid-template-rows: auto auto; }
+  .g3 .tall { grid-row: span 2; }
+  .g1 { grid-template-columns: minmax(0, 620px); justify-content: center; }
+  .g2, .g3b { grid-template-columns: repeat(2, 1fr); }
+  .g3b { grid-template-columns: repeat(3, 1fr); }
+
+  figure { background: #fff; border: 2px solid var(--choco); border-radius: 18px; overflow: hidden; position: relative; }
+  figure button { all: unset; cursor: zoom-in; display: block; width: 100%; height: 100%; }
+  figure img { width: 100%; height: 100%; object-fit: contain; transition: transform .45s ease; }
+  figure.cover img { object-fit: cover; }
+  figure:hover img { transform: scale(1.025); }
+  figcaption { position: absolute; left: 12px; bottom: 12px; font-size: 12px; font-weight: 700; background: var(--choco); color: var(--butter); padding: 5px 12px; border-radius: 999px; pointer-events: none; }
+  .g3 figure:not(.tall) { aspect-ratio: 4 / 3; }
+  .g3 figure:not(.tall) img { padding: 8%; }
+
+  /* Contato */
+  .contact { min-height: 80vh; display: flex; flex-direction: column; justify-content: space-between; gap: 56px; }
+  .contact h2 { font-size: clamp(60px, 12vw, 176px); color: var(--blue); }
+  .contact-links { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 36px; }
+  .btn { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 700; font-size: clamp(15px, 1.6vw, 18px); padding: 14px 26px; border-radius: 999px; border: 2px solid var(--butter); transition: background .2s, color .2s; }
+  .btn.solid { background: var(--butter); color: var(--choco); }
+  .btn:hover { background: var(--blue); border-color: var(--blue); color: var(--choco); }
+  .contact-foot { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; font-size: 13px; opacity: .85; }
+
+  /* Lightbox */
+  .lightbox { position: fixed; inset: 0; background: rgba(36, 24, 23, .94); display: none; align-items: center; justify-content: center; padding: 4vmin; z-index: 10; cursor: zoom-out; }
+  .lightbox.open { display: flex; }
+  .lightbox img { max-width: 100%; max-height: 100%; border-radius: 10px; background: #fff; }
+  .lightbox .close { position: absolute; top: 18px; right: 22px; color: var(--butter); font-size: 15px; font-weight: 700; background: none; border: 0; cursor: pointer; }
+
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--choco); outline-offset: 4px; }
+  .choco a:focus-visible { outline-color: var(--blue); }
+
+  @media (max-width: 820px) {
+    .toc, .about { grid-template-columns: 1fr; }
+    .project-head { grid-template-columns: 1fr; }
+    .g3 { grid-template-columns: 1fr 1fr; }
+    .g3 .tall { grid-row: auto; grid-column: span 2; }
+    .g3b { grid-template-columns: 1fr 1fr; }
+    .g3b figure:first-child { grid-column: span 2; }
+    .topbar nav { display: none; }
+  }
+  @media (max-width: 520px) {
+    .g2, .g3b, .g3 { grid-template-columns: 1fr; }
+    .g3 .tall, .g3b figure:first-child { grid-column: auto; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } figure img { transition: none; } }
+</style>
+</head>
+<body>
+
+<header class="section blue hero">
+  <div class="wrap topbar" style="width:100%">
+    <span>Designer de marca, conteúdo e produto</span>
+    <nav aria-label="Navegação">
+      <a href="#sobre">Sobre</a>
+      <a href="#trabalhos">Trabalhos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+  <div class="wrap" style="width:100%">
+    <h1 class="display hero-title"><span>Camila</span><span>Mendonça</span></h1>
+    <div class="hero-sub">
+      <span class="pill">Portfólio</span>
+      <p>Designer de marca, conteúdo e produto.</p>
+    </div>
+  </div>
+  <div class="wrap hero-foot" style="width:100%">
+    <span>Figma · Canva · Affinity</span>
+    <span>camilamendoncaufu@gmail.com</span>
+  </div>
+</header>
+
+<section class="section choco" aria-labelledby="sumario">
+  <div class="wrap toc">
+    <h2 id="sumario" class="display">Sumário</h2>
+    <ol>
+      <li><a href="#sobre"><span>01</span><span>Sobre mim</span></a></li>
+      <li><a href="#projeto-1"><span>02</span><span>Vetorização de arte</span></a></li>
+      <li><a href="#projeto-2"><span>03</span><span>Desenho para estamparia</span></a></li>
+      <li><a href="#projeto-3"><span>04</span><span>Arte e divulgação de um corta-vento</span></a></li>
+      <li><a href="#projeto-4"><span>05</span><span>Elementos e composição para eventos</span></a></li>
+      <li><a href="#contato"><span>06</span><span>Contato</span></a></li>
+    </ol>
+  </div>
+</section>
+
+<section id="sobre" class="section butter" aria-labelledby="ola">
+  <div class="wrap about">
+    <div>
+      <h2 id="ola" class="display">Olá, eu sou a Camila!</h2>
+      <p class="lead">Designer de marca, conteúdo e produto.</p>
+    </div>
+    <div class="facts">
+      <div>
+        <h3>Softwares que utilizo</h3>
+        <div class="chips">
+          <span class="pill">Figma</span>
+          <span class="pill">Canva</span>
+          <span class="pill">Affinity</span>
+        </div>
+      </div>
+      <div>
+        <h3>Arquivos entregues</h3>
+        <div class="chips">
+          <span class="pill">.svg</span>
+          <span class="pill">.png</span>
+          <span class="pill">.pdf</span>
+        </div>
+        <p style="margin-top:12px">Todos vetorizados.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="trabalhos" class="section choco divider">
+  <h2 class="display">Traba&shy;lhos</h2>
+  <p>4 projetos selecionados</p>
+</section>
+
+<section id="projeto-1" class="section butter" aria-labelledby="p1">
+  <div class="wrap">
+    <div class="project-head">
+      <span class="display num" aria-hidden="true">01</span>
+      <div>
+        <h3 id="p1">Vetorização de arte</h3>
+        <p>Trabalho a partir de um esboço: arte feita para estampa de camiseta e elementos visuais.</p>
+        <div class="meta"><span class="pill">Vetorização</span><span class="pill">Estampa</span><span class="pill">Ilustração</span></div>
+      </div>
+    </div>
+    <div class="gallery g3">
+      <figure class="tall"><button aria-label="Ampliar: composição motor e carro"><img src="img/p1-composicao.webp" alt="Composição com o carro vermelho, o motor e ferramentas vetorizados" width="1400" height="1917" loading="lazy"></button><figcaption>Composição</figcaption></figure>
+      <figure><button aria-label="Ampliar: motor"><img src="img/p1-motor.webp" alt="Ilustração vetorial de um motor V8 vermelho" width="1400" height="1074" loading="lazy"></button><figcaption>Motor</figcaption></figure>
+      <figure><button aria-label="Ampliar: carro"><img src="img/p1-carro.webp" alt="Ilustração vetorial de um carro clássico vermelho" width="1400" height="682" loading="lazy"></button><figcaption>Carro</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="projeto-2" class="section blue" aria-labelledby="p2">
+  <div class="wrap">
+    <div class="project-head">
+      <span class="display num" aria-hidden="true">02</span>
+      <div>
+        <h3 id="p2">Desenho para estamparia</h3>
+        <p>Criação e composição de uma arte para estampa de camiseta, inspirada no propósito da instituição.</p>
+        <div class="meta"><span class="pill">Criação</span><span class="pill">Composição</span><span class="pill">Estampa</span></div>
+      </div>
+    </div>
+    <div class="gallery g1">
+      <figure><button aria-label="Ampliar: estampa leão"><img src="img/p2-leao.webp" alt="Estampa em preto e amarelo com um leão e a frase Onde campeões são feitos" width="1400" height="1928" loading="lazy"></button><figcaption>Estampa Leão</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="projeto-3" class="section butter" aria-labelledby="p3">
+  <div class="wrap">
+    <div class="project-head">
+      <span class="display num" aria-hidden="true">03</span>
+      <div>
+        <h3 id="p3">Arte e divulgação de um corta-vento</h3>
+        <p>Criação da arte para a estampa de um corta-vento e da divulgação nas redes sociais.</p>
+        <div class="meta"><span class="pill">Estampa</span><span class="pill">Mockup</span><span class="pill">Redes sociais</span></div>
+      </div>
+    </div>
+    <div class="gallery g2">
+      <figure><button aria-label="Ampliar: mockup do corta-vento"><img src="img/p3-arte-2.webp" alt="Mockup do corta-vento preto e amarelo, frente e costas" width="1400" height="1750" loading="lazy"></button><figcaption>Mockup</figcaption></figure>
+      <figure><button aria-label="Ampliar: post de divulgação"><img src="img/p3-arte-3.webp" alt="Post de divulgação do corta-vento AAAE para Instagram" width="1400" height="1750" loading="lazy"></button><figcaption>Divulgação</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="projeto-4" class="section blue" aria-labelledby="p4">
+  <div class="wrap">
+    <div class="project-head">
+      <span class="display num" aria-hidden="true">04</span>
+      <div>
+        <h3 id="p4">Elementos e composição para eventos</h3>
+        <p>Criação de elementos e composição de uma identidade visual para um evento.</p>
+        <div class="meta"><span class="pill">Identidade visual</span><span class="pill">Evento</span><span class="pill">Banner</span></div>
+      </div>
+    </div>
+    <div class="gallery g3b">
+      <figure><button aria-label="Ampliar: banner com line-up"><img src="img/p4-banner.webp" alt="Banner do evento Submundo72 com o line-up de DJs" width="1400" height="1750" loading="lazy"></button><figcaption>Banner</figcaption></figure>
+      <figure><button aria-label="Ampliar: banner save the date"><img src="img/p4-banner-2.webp" alt="Banner save the date do evento Submundo72" width="1400" height="1750" loading="lazy"></button><figcaption>Save the date</figcaption></figure>
+      <figure><button aria-label="Ampliar: elementos"><img src="img/p4-elementos.webp" alt="Elementos visuais da identidade do Submundo72" width="1400" height="1750" loading="lazy"></button><figcaption>Elementos</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<footer id="contato" class="section choco contact" aria-labelledby="vamos">
+  <div class="wrap" style="width:100%">
+    <h2 id="vamos" class="display">Vamos traba&shy;lhar juntos?</h2>
+    <div class="contact-links">
+      <a class="btn solid" href="mailto:camilamendoncaufu@gmail.com">camilamendoncaufu@gmail.com</a>
+      <a class="btn" href="https://www.workana.com/freelancer/b96db4957e8e832d74e78ce736827ad8" target="_blank" rel="noopener">Perfil na Workana →</a>
+    </div>
+  </div>
+  <div class="wrap contact-foot" style="width:100%">
+    <span>Camila Mendonça · Portfólio</span>
+    <span>Arquivos entregues em .svg, .png e .pdf (vetorizados)</span>
+  </div>
+</footer>
+
+<div class="lightbox" role="dialog" aria-modal="true" aria-label="Imagem ampliada">
+  <button class="close" aria-label="Fechar">Fechar ✕</button>
+  <img alt="">
+</div>
+
+<script>
+  const lb = document.querySelector('.lightbox');
+  const lbImg = lb.querySelector('img');
+  let last = null;
+  document.querySelectorAll('figure button').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const img = btn.querySelector('img');
+      lbImg.src = img.src; lbImg.alt = img.alt;
+      last = btn; lb.classList.add('open');
+      lb.querySelector('.close').focus();
+    });
+  });
+  const close = () => { lb.classList.remove('open'); if (last) last.focus(); };
+  lb.addEventListener('click', close);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && lb.classList.contains('open')) close(); });
+</script>
+</body>
+</html>
